@@ -7,7 +7,7 @@ Projekt je rozdělen do 12 lekcí. Každá lekce navazuje na předchozí a přid
 
 Na konci projektu by mělo být možné používat vlastní třídu například takto:
 
-
+```python
 a = Fraction(1, 2)
 b = Fraction(3, 4)
 
@@ -18,3 +18,4 @@ print(a / b)  # 2/3
 
 print(a == Fraction(2, 4))  # True
 print(float(a))             # 0.5
+```
