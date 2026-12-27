@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Fraction.Tests/Fraction.Tests.csproj" Id="7ba1ebfc-a315-4e26-9e86-5c674fa1bae6" />
+  <Project Path="Fraction/Fraction.csproj" />
+</Solution>
