@@ -30,9 +30,22 @@ def simplify(a,b):
     b * -1
     mujvysledek=a//nsn,b//nsn
  return mujvysledek
+
+
+
+
 print(simplify(2,4))
 print(simplify(6,9))
 print(simplify(10,5))
 print(simplify(-2,4))
 print(simplify(-2,4))
 print(simplify(-2,-4))
+
+
+
+class fraction:
+    def __init__(self,numerator,denominator):
+       self.numerator, self.denominator = simplify(numerator,denominator)
+a=fraction(2,4)
+print(a.numerator)
+print(a.denominator)       
